@@ -1,5 +1,5 @@
 import React from 'react'
-import { Route, Router, Routes } from 'react-router-dom'
+import { Route, BrowserRouter as Router, Routes } from 'react-router-dom'
 import WebRoutes from './WebRoutes'
 import AdminRoutes from './AdminRoutes'
 import UserRoutes from './UserRoutes'
@@ -11,7 +11,7 @@ const Navigation = () => {
         <>
             <Router>
                 <Routes>
-                    <Route path='/*' element={<WebRoutes />} />
+                    <Route path='/' element={<WebRoutes />} />
                     <Route path='/admin' element={<AdminRoutes />} />
                     <Route path='/user' element={<UserRoutes />} />
                     <Route path='/doctor' element={<DoctorRoutes />} />
